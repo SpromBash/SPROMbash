@@ -6,7 +6,7 @@ Técnico Superior en Desarrollo de Aplicaciones Multiplataforma con curso de esp
 
 ## Ahora mismo
 - 🧪 Resolviendo máquinas de Hack The Box y documentándolas en mi web de writeups.
-- 📚 Hack The Box Academy y scripting en Bash con Hack4u.
+- 📚 Hack The Box Academy e introducción al hacking con Hack4u.
 - 🔧 Puliendo mis proyectos para que sean sólidos y explicables.
 
 ## Proyectos destacados
