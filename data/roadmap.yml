@@ -1,0 +1,27 @@
+# Hoja de ruta de certificaciones. La Action regenera assets/roadmap.svg a partir de aquí.
+#
+#   nombre: nombre corto de la certificación
+#   anio:   un año (2027) o "Después"; las que comparten año se apilan en la misma columna
+#   estado: en_curso | objetivo | obtenida
+#
+# Cuando apruebe una, basta con cambiar su estado a "obtenida".
+
+- nombre: eJPT
+  anio: 2026
+  estado: en_curso
+
+- nombre: CPTS
+  anio: 2027
+  estado: objetivo
+
+- nombre: CWES
+  anio: 2028
+  estado: objetivo
+
+- nombre: CDSA
+  anio: 2028
+  estado: objetivo
+
+- nombre: CWEE
+  anio: Después
+  estado: objetivo

@@ -1,15 +1,20 @@
-name: Actualizar últimos writeups
+name: Actualizar perfil
 
 on:
   schedule:
     - cron: "23 6 * * *"   # cada día a las 06:23 UTC
   workflow_dispatch:
+  push:                    # al cambiar la hoja de ruta o el script, regenera en el acto
+    branches: [main]
+    paths:
+      - data/roadmap.yml
+      - .github/scripts/update-profile.sh
 
 permissions:
   contents: write
 
 concurrency:
-  group: update-writeups
+  group: update-profile
   cancel-in-progress: false
 
 jobs:
@@ -20,19 +25,19 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - name: Regenerar el bloque de writeups
+      - name: Regenerar tarjetas, writeups y hoja de ruta
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: bash .github/scripts/update-writeups.sh README.md
+        run: bash .github/scripts/update-profile.sh README.md
 
       - name: Commit solo si hay cambios
         run: |
-          if git diff --quiet -- README.md; then
-            echo "Sin cambios en los writeups; no hago commit."
+          git add README.md assets
+          if git diff --cached --quiet; then
+            echo "Sin cambios; no hago commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "docs: actualizar últimos writeups"
+          git commit -m "docs: actualizar perfil (writeups, tarjetas y hoja de ruta)"
           git push

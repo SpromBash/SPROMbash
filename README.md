@@ -58,38 +58,27 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 
 ## 🎯 Ahora mismo
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>📜 eJPT</h3>
-      Preparando la certificación <b>eJPT</b>: mi primer objetivo de la hoja de ruta.<br><br>
-      <img src="https://img.shields.io/badge/estado-en_curso-B45309?style=flat-square" alt="Estado: en curso">
-    </td>
-    <td width="33%" valign="top">
-      <h3>🧑‍💻 Hack4u</h3>
-      Haciendo el curso de <b>Introducción al Hacking</b> de Hack4u.<br><br>
-      <img src="https://img.shields.io/badge/curso-en_curso-B45309?style=flat-square" alt="Curso: en curso">
-    </td>
-    <td width="33%" valign="top">
-      <h3>🟩 Hack The Box</h3>
-      Starting Point: <b>Responder</b>, <b>Three</b>, <b>Vaccine</b> y <b>Oopsie</b>, documentadas en mi web.<br><br>
-      <img src="https://img.shields.io/badge/HTB-practicando-1B2A49?style=flat-square&logo=hackthebox&logoColor=white" alt="Hack The Box: practicando">
-    </td>
-  </tr>
-</table>
+<!-- NOW:START -->
+<p align="center">
+  <img src="assets/now/ejpt.svg" width="32%" alt="eJPT: en curso, examen previsto a inicios de 2027">
+  <img src="assets/now/hack4u.svg" width="32%" alt="Hack4u: curso de Introducción al Hacking, en curso">
+  <img src="assets/now/htb.svg" width="32%" alt="Hack The Box: practicando, 4 máquinas documentadas en Starting Point">
+</p>
+<!-- NOW:END -->
 
 ## 📝 Últimos writeups
 
 <!-- WRITEUPS:START -->
-| Máquina | Sistema | Dificultad | Técnicas | Fecha |
-|:--|:--|:--|:--|:--|
-| **[Oopsie](https://sprombash.github.io/htb-writeups/oopsie/)** ![Starting Point](https://img.shields.io/badge/Starting_Point-4B5563?style=flat-square) | ![Linux](https://img.shields.io/badge/Linux-1B2A49?style=flat-square&logo=linux&logoColor=white) | ![Very Easy](https://img.shields.io/badge/Very_Easy-2E7D32?style=flat-square) | IDOR · Cookie tampering · PHP reverse shell · SUID PATH hijacking | 28/11/2026 |
-| **[Vaccine](https://sprombash.github.io/htb-writeups/vaccine/)** ![Starting Point](https://img.shields.io/badge/Starting_Point-4B5563?style=flat-square) | ![Linux](https://img.shields.io/badge/Linux-1B2A49?style=flat-square&logo=linux&logoColor=white) | ![Very Easy](https://img.shields.io/badge/Very_Easy-2E7D32?style=flat-square) | FTP anónimo · ZIP/MD5 cracking · SQLi PostgreSQL · sudo vi (GTFOBins) | 25/11/2026 |
-| **[Three](https://sprombash.github.io/htb-writeups/three/)** ![Starting Point](https://img.shields.io/badge/Starting_Point-4B5563?style=flat-square) | ![Linux](https://img.shields.io/badge/Linux-1B2A49?style=flat-square&logo=linux&logoColor=white) | ![Very Easy](https://img.shields.io/badge/Very_Easy-2E7D32?style=flat-square) | Vhosts · S3 bucket misconfig · PHP webshell | 23/11/2026 |
-| **[Responder](https://sprombash.github.io/htb-writeups/responder/)** ![Starting Point](https://img.shields.io/badge/Starting_Point-4B5563?style=flat-square) | ![Windows](https://img.shields.io/badge/Windows-1B2A49?style=flat-square) | ![Very Easy](https://img.shields.io/badge/Very_Easy-2E7D32?style=flat-square) | LFI · captura NTLM · WinRM | 18/11/2026 |
+<p align="center">
+  <a href="https://sprombash.github.io/htb-writeups/oopsie/"><img src="assets/writeups/oopsie.svg" width="48%" alt="Oopsie — Linux, Very Easy, Starting Point: IDOR · Cookie tampering · PHP reverse shell · SUID PATH hijacking (28/11/2026)"></a>
+  <a href="https://sprombash.github.io/htb-writeups/vaccine/"><img src="assets/writeups/vaccine.svg" width="48%" alt="Vaccine — Linux, Very Easy, Starting Point: FTP anónimo · ZIP/MD5 cracking · SQLi PostgreSQL · sudo vi (GTFOBins) (25/11/2026)"></a>
+  <br>
+  <a href="https://sprombash.github.io/htb-writeups/three/"><img src="assets/writeups/three.svg" width="48%" alt="Three — Linux, Very Easy, Starting Point: Vhosts · S3 bucket misconfig · PHP webshell (23/11/2026)"></a>
+  <a href="https://sprombash.github.io/htb-writeups/responder/"><img src="assets/writeups/responder.svg" width="48%" alt="Responder — Windows, Very Easy, Starting Point: LFI · captura NTLM · WinRM (18/11/2026)"></a>
+</p>
 <!-- WRITEUPS:END -->
 
-<sub>Se actualiza solo cada día desde [htb-writeups](https://github.com/SPROMbash/htb-writeups). Solo máquinas retiradas o de Starting Point, sin flags ni credenciales.</sub>
+<p align="center"><sub>Se actualiza solo cada día desde <a href="https://github.com/SPROMbash/htb-writeups">htb-writeups</a>. Solo máquinas retiradas o de Starting Point, sin flags ni credenciales.</sub></p>
 
 ## 📂 Proyectos
 
@@ -125,20 +114,20 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 
 ## 🗺️ Hoja de ruta de certificaciones
 
-<sub>Ninguna obtenida todavía: la eJPT está en preparación y el resto son objetivos.</sub>
-
-![eJPT: en curso](https://img.shields.io/badge/eJPT-En_curso-B45309?style=for-the-badge)
-→
-![CPTS: objetivo 2027](https://img.shields.io/badge/CPTS-Objetivo_2027-4B5563?style=for-the-badge&logo=hackthebox&logoColor=white)
-→
-![CWES: objetivo 2028](https://img.shields.io/badge/CWES-Objetivo_2028-4B5563?style=for-the-badge&logo=hackthebox&logoColor=white)
-![CDSA: objetivo 2028](https://img.shields.io/badge/CDSA-Objetivo_2028-4B5563?style=for-the-badge&logo=hackthebox&logoColor=white)
-→
-![CWEE: objetivo](https://img.shields.io/badge/CWEE-Objetivo-4B5563?style=for-the-badge&logo=hackthebox&logoColor=white)
+<!-- ROADMAP:START -->
+<p align="center">
+  <img src="assets/roadmap.svg" width="840" alt="Hoja de ruta de certificaciones: 2026: eJPT (en curso) → 2027: CPTS (objetivo) → 2028: CWES (objetivo) y CDSA (objetivo) → Después: CWEE (objetivo)">
+</p>
+<p align="center">Ninguna obtenida todavía: la eJPT está en preparación y el resto son objetivos.</p>
+<!-- ROADMAP:END -->
 
 ## 🔗 Contacto
 
-[![Web de writeups](https://img.shields.io/badge/Web_de_writeups-1B2A49?style=for-the-badge&logo=materialformkdocs&logoColor=white)](https://sprombash.github.io/htb-writeups/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tecen-diaz/)
+<div align="center">
+  <p>Busco contrato formativo o prácticas de pentesting en Canarias. Hablamos.</p>
+  <a href="https://sprombash.github.io/htb-writeups/"><img src="https://img.shields.io/badge/Web_de_writeups-1B2A49?style=for-the-badge&logo=materialformkdocs&logoColor=white" alt="Web de writeups"></a>
+  <a href="https://www.linkedin.com/in/tecen-diaz/"><img src="https://img.shields.io/badge/LinkedIn-1B2A49?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI0LjYiIHI9IjIuNCIvPjxyZWN0IHg9IjIuOSIgeT0iOC40IiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjEyLjYiLz48cGF0aCBkPSJNOS42IDguNGg0djEuOGMuNi0xLjEgMi0yLjEgNC4xLTIuMSA0LjIgMCA0LjkgMi43IDQuOSA2LjNWMjFoLTQuMnYtNS45YzAtMS40IDAtMy4zLTItMy4zcy0yLjQgMS42LTIuNCAzLjJWMjFIOS42eiIvPjwvZz48L3N2Zz4%3D" alt="LinkedIn"></a>
+  <a href="https://github.com/SPROMbash"><img src="https://img.shields.io/badge/GitHub-1B2A49?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1B2A49&height=100&section=footer" alt="" width="100%">

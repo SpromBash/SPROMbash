@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="220" viewBox="0 0 290 220" role="img" aria-labelledby="t d">
+  <title id="t">Hack The Box</title>
+  <desc id="d">Hack The Box: practicando, 4 máquinas documentadas en Starting Point</desc>
+  <rect x="0.5" y="0.5" width="289" height="219" rx="14" fill="#1B2A49" stroke="#34497A"/>
+  <circle cx="44" cy="46" r="22" fill="#22355C" stroke="#34497A"/>
+  <g fill="none" stroke="#9DB8E8" stroke-width="2" stroke-linejoin="round"><path d="M44 32 L56 39 L56 53 L44 60 L32 53 L32 39 Z"/><path d="M32 39 L44 46 L56 39 M44 46 L44 60"/></g>
+  <text x="24" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Hack The Box</text>
+  <text x="24" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#B4C6EA"><tspan font-weight="700" fill="#FFFFFF">4</tspan> máquinas documentadas</text>
+  <text x="24" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#B4C6EA">Starting Point</text>
+  <rect x="24" y="174" width="126" height="26" rx="13" fill="#B45309"/>
+  <circle cx="38" cy="187" r="3.5" fill="#FFFFFF"/>
+  <text x="48" y="191.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="12" font-weight="700" letter-spacing=".5" fill="#FFFFFF">PRACTICANDO</text>
+</svg>

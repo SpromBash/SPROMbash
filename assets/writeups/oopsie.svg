@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" role="img" aria-labelledby="t d">
+  <title id="t">Oopsie</title>
+  <desc id="d">Oopsie: Linux, Very Easy, Starting Point. IDOR · Cookie tampering · PHP reverse shell · …. Publicado el 28/11/2026.</desc>
+  <rect x="0.5" y="0.5" width="439" height="199" rx="14" fill="#1B2A49" stroke="#34497A"/>
+  <rect x="24" y="25" width="18" height="16" rx="3" fill="none" stroke="#9DB8E8" stroke-width="1.6"/>
+  <text x="27" y="37" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="9" font-weight="700" fill="#9DB8E8">&gt;_</text>
+  <text x="52" y="38" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#B4C6EA">Linux</text>
+  <rect x="318" y="21" width="98" height="24" rx="12" fill="#2E7D32"/>
+  <text x="367" y="37" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="12" font-weight="700" letter-spacing=".5" fill="#FFFFFF">VERY EASY</text>
+  <text x="24" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">Oopsie</text>
+  <text x="24" y="124" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#B4C6EA">Starting Point · 28/11/2026</text>
+  <line x1="24" y1="146" x2="416" y2="146" stroke="#34497A"/>
+  <text x="24" y="175" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#9DB8E8">IDOR · Cookie tampering · PHP reverse shell · …</text>
+  <text x="416" y="175" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="16" font-weight="700" fill="#9DB8E8">↗</text>
+</svg>
