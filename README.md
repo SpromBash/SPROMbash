@@ -19,6 +19,37 @@ Busco     : Contrato formativo de pentesting en Canarias
 Dónde     : Santa Cruz de Tenerife, Canarias
 Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 ```
+## 📂 Proyectos
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://sprombash.github.io/htb-writeups/"><img src="assets/htb-writeups.webp" alt="Portada de la web htb-writeups" width="100%"></a>
+      <h3><a href="https://github.com/SPROMbash/htb-writeups">htb-writeups</a></h3>
+      Mi web de writeups de Hack The Box. Se construye y publica sola con cada push.<br><br>
+      <img src="https://img.shields.io/badge/MkDocs_Material-1B2A49?style=flat-square&logo=materialformkdocs&logoColor=white" alt="MkDocs Material">
+      <img src="https://img.shields.io/badge/GitHub_Actions-1B2A49?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+      <img src="https://img.shields.io/badge/GitHub_Pages-1B2A49?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://sprombash.github.io/Cenco-Website/"><img src="assets/cenco-website.webp" alt="Portada de la propuesta de rediseño de Cenco" width="100%"></a>
+      <h3><a href="https://github.com/SPROMbash/Cenco-Website">Cenco-Website</a></h3>
+      Propuesta de rediseño para Cenco, empresa de artículos publicitarios de Tenerife (no llegó a desplegarse). Sin dependencias, accesible, y de ~4 MB a ~260 KB en imágenes.<br><br>
+      <img src="https://img.shields.io/badge/HTML-1B2A49?style=flat-square&logo=html5&logoColor=white" alt="HTML">
+      <img src="https://img.shields.io/badge/CSS-1B2A49?style=flat-square&logo=css&logoColor=white" alt="CSS">
+      <img src="https://img.shields.io/badge/JavaScript-1B2A49?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/SPROMbash/Inventario-DAD"><img src="assets/inventario-dad.svg" alt="Arquitectura de Inventario-DAD: JavaFX, controladores, DAO, Hibernate y MySQL" width="100%"></a>
+      <h3><a href="https://github.com/SPROMbash/Inventario-DAD">Inventario-DAD</a></h3>
+      Inventario escolar por aula: productos con EAN-13 y RFID, categorías y registro de entradas y salidas.<br><br>
+      <img src="https://img.shields.io/badge/Java-1B2A49?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+      <img src="https://img.shields.io/badge/JavaFX-1B2A49?style=flat-square" alt="JavaFX">
+      <img src="https://img.shields.io/badge/Hibernate-1B2A49?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate">
+      <img src="https://img.shields.io/badge/MySQL-1B2A49?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+    </td>
+  </tr>
+</table>
 
 ## 🧰 Herramientas
 
@@ -79,38 +110,6 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 <!-- WRITEUPS:END -->
 
 <p align="center"><sub>Se actualiza solo cada día desde <a href="https://github.com/SPROMbash/htb-writeups">htb-writeups</a>. Solo máquinas retiradas o de Starting Point, sin flags ni credenciales.</sub></p>
-
-## 📂 Proyectos
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://sprombash.github.io/htb-writeups/"><img src="assets/htb-writeups.webp" alt="Portada de la web htb-writeups" width="100%"></a>
-      <h3><a href="https://github.com/SPROMbash/htb-writeups">htb-writeups</a></h3>
-      Mi web de writeups de Hack The Box. Se construye y publica sola con cada push.<br><br>
-      <img src="https://img.shields.io/badge/MkDocs_Material-1B2A49?style=flat-square&logo=materialformkdocs&logoColor=white" alt="MkDocs Material">
-      <img src="https://img.shields.io/badge/GitHub_Actions-1B2A49?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-      <img src="https://img.shields.io/badge/GitHub_Pages-1B2A49?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://sprombash.github.io/Cenco-Website/"><img src="assets/cenco-website.webp" alt="Portada de la propuesta de rediseño de Cenco" width="100%"></a>
-      <h3><a href="https://github.com/SPROMbash/Cenco-Website">Cenco-Website</a></h3>
-      Propuesta de rediseño para Cenco, empresa de artículos publicitarios de Tenerife (no llegó a desplegarse). Sin dependencias, accesible, y de ~4 MB a ~260 KB en imágenes.<br><br>
-      <img src="https://img.shields.io/badge/HTML-1B2A49?style=flat-square&logo=html5&logoColor=white" alt="HTML">
-      <img src="https://img.shields.io/badge/CSS-1B2A49?style=flat-square&logo=css&logoColor=white" alt="CSS">
-      <img src="https://img.shields.io/badge/JavaScript-1B2A49?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/SPROMbash/Inventario-DAD"><img src="assets/inventario-dad.svg" alt="Arquitectura de Inventario-DAD: JavaFX, controladores, DAO, Hibernate y MySQL" width="100%"></a>
-      <h3><a href="https://github.com/SPROMbash/Inventario-DAD">Inventario-DAD</a></h3>
-      Inventario escolar por aula: productos con EAN-13 y RFID, categorías y registro de entradas y salidas.<br><br>
-      <img src="https://img.shields.io/badge/Java-1B2A49?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-      <img src="https://img.shields.io/badge/JavaFX-1B2A49?style=flat-square" alt="JavaFX">
-      <img src="https://img.shields.io/badge/Hibernate-1B2A49?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate">
-      <img src="https://img.shields.io/badge/MySQL-1B2A49?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-    </td>
-  </tr>
-</table>
 
 ## 🗺️ Hoja de ruta de certificaciones
 
