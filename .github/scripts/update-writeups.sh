@@ -45,10 +45,21 @@ tags() {
     /^tags:/ { intags = 1; next }
     intags && /^[[:space:]]*-[[:space:]]+/ {
       sub(/^[[:space:]]*-[[:space:]]+/, ""); gsub(/["\x27]/, "")
-      out = out (out ? " · " : "") $0; next
+      out = out (out ? ";" : "") $0; next
     }
     intags { intags = 0 }
     END { print out }' "$1"
+}
+
+# Insignia flat-square de shields.io: badge <texto> <color> [logo].
+# En la URL, "-" se escribe "--", "_" se escribe "__" y los espacios "_".
+badge() {
+  local text="$1" color="$2" logo="${3:-}" enc
+  enc="${text//%/%25}"; enc="${enc//\//%2F}"; enc="${enc//\?/%3F}"; enc="${enc//#/%23}"
+  enc="${enc//-/--}"; enc="${enc//_/__}"; enc="${enc// /_}"
+  local url="https://img.shields.io/badge/${enc}-${color}?style=flat-square"
+  [[ -n "$logo" ]] && url+="&logo=${logo}&logoColor=white"
+  printf '![%s](%s)' "$text" "$url"
 }
 
 # Quita caracteres que romperían el markdown del enlace.
@@ -86,13 +97,26 @@ done < <(gh api "repos/$REPO/contents/machines" --jq '.[] | select(.type == "dir
   if [[ ! -s "$tmp/rows.tsv" ]]; then
     echo "_Todavía no hay writeups publicados._"
   else
+    echo "| Máquina | Sistema | Dificultad | Técnicas | Fecha |"
+    echo "|:--|:--|:--|:--|:--|"
     sort -r -t $'\t' -k1,1 -k2,2 "$tmp/rows.tsv" | head -n "$LIMIT" |
     while IFS=$'\t' read -r date name title taglist techniques; do
       IFS=- read -r y m d <<<"$date"
-      line="- **[$title]($SITE/$name/)** · $d/$m/$y"
-      [[ -n "$taglist" ]] && line+=" · $taglist"
-      [[ -n "$techniques" ]] && line+=" — _${techniques}_"
-      echo "$line"
+      os="" diff="" extra=""
+      IFS=';' read -ra tagarr <<<"$taglist"
+      for t in "${tagarr[@]}"; do
+        case "${t,,}" in
+          linux|windows|freebsd|openbsd|android|other) os="$t" ;;
+          "very easy"|easy) diff="$(badge "$t" 2E7D32)" ;;
+          medium)           diff="$(badge "$t" B45309)" ;;
+          hard)             diff="$(badge "$t" B91C1C)" ;;
+          insane)           diff="$(badge "$t" 6D28D9)" ;;
+          *)                extra+=" $(badge "$t" 4B5563)" ;;
+        esac
+      done
+      oscell=""
+      [[ -n "$os" ]] && oscell="$(badge "$os" 1B2A49 "$([[ ${os,,} == linux ]] && echo linux)")"
+      echo "| **[$title]($SITE/$name/)**$extra | $oscell | $diff | ${techniques:-—} | $d/$m/$y |"
     done
   fi
   echo "$END"
