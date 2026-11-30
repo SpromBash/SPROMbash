@@ -9,16 +9,6 @@
   </picture>
 </p>
 
-```console
-SpromBash@kali:~$ whoami
-sprombash
-SpromBash@kali:~$ cat about.txt
-Soy       : Tecén Díaz, Junior Pentester
-Formación : CFGS DAM + Curso de Especialización en Ciberseguridad
-Busco     : Contrato formativo de pentesting en Canarias
-Dónde     : Santa Cruz de Tenerife, Canarias
-Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
-```
 ## 📂 Proyectos
 
 <table>
@@ -50,6 +40,41 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
     </td>
   </tr>
 </table>
+
+```console
+SpromBash@kali:~$ whoami
+sprombash
+SpromBash@kali:~$ cat about.txt
+Soy       : Tecén Díaz, Junior Pentester
+Formación : CFGS DAM + Curso de Especialización en Ciberseguridad
+Busco     : Contrato formativo de pentesting en Canarias
+Dónde     : Santa Cruz de Tenerife, Canarias
+Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
+```
+
+## 🎯 Ahora mismo
+
+<!-- NOW:START -->
+<p align="center">
+  <img src="assets/now/ejpt.svg" width="32%" alt="eJPT: en curso, examen previsto a inicios de 2027">
+  <img src="assets/now/hack4u.svg" width="32%" alt="Hack4u: curso de Introducción al Hacking, en curso">
+  <img src="assets/now/htb.svg" width="32%" alt="Hack The Box: practicando, 4 máquinas documentadas en Starting Point">
+</p>
+<!-- NOW:END -->
+
+## 📝 Últimos writeups
+
+<!-- WRITEUPS:START -->
+<p align="center">
+  <a href="https://sprombash.github.io/htb-writeups/oopsie/"><img src="assets/writeups/oopsie.svg" width="48%" alt="Oopsie — Linux, Very Easy, Starting Point: IDOR · Cookie tampering · PHP reverse shell · SUID PATH hijacking (28/11/2026)"></a>
+  <a href="https://sprombash.github.io/htb-writeups/vaccine/"><img src="assets/writeups/vaccine.svg" width="48%" alt="Vaccine — Linux, Very Easy, Starting Point: FTP anónimo · ZIP/MD5 cracking · SQLi PostgreSQL · sudo vi (GTFOBins) (25/11/2026)"></a>
+  <br>
+  <a href="https://sprombash.github.io/htb-writeups/three/"><img src="assets/writeups/three.svg" width="48%" alt="Three — Linux, Very Easy, Starting Point: Vhosts · S3 bucket misconfig · PHP webshell (23/11/2026)"></a>
+  <a href="https://sprombash.github.io/htb-writeups/responder/"><img src="assets/writeups/responder.svg" width="48%" alt="Responder — Windows, Very Easy, Starting Point: LFI · captura NTLM · WinRM (18/11/2026)"></a>
+</p>
+<!-- WRITEUPS:END -->
+
+<p align="center"><sub>Se actualiza solo cada día desde <a href="https://github.com/SPROMbash/htb-writeups">htb-writeups</a>. Solo máquinas retiradas o de Starting Point, sin flags ni credenciales.</sub></p>
 
 ## 🧰 Herramientas
 
@@ -86,30 +111,6 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 ![MySQL](https://img.shields.io/badge/SQL_%2F_MySQL-1B2A49?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-1B2A49?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-1B2A49?style=for-the-badge&logo=docker&logoColor=white)
-
-## 🎯 Ahora mismo
-
-<!-- NOW:START -->
-<p align="center">
-  <img src="assets/now/ejpt.svg" width="32%" alt="eJPT: en curso, examen previsto a inicios de 2027">
-  <img src="assets/now/hack4u.svg" width="32%" alt="Hack4u: curso de Introducción al Hacking, en curso">
-  <img src="assets/now/htb.svg" width="32%" alt="Hack The Box: practicando, 4 máquinas documentadas en Starting Point">
-</p>
-<!-- NOW:END -->
-
-## 📝 Últimos writeups
-
-<!-- WRITEUPS:START -->
-<p align="center">
-  <a href="https://sprombash.github.io/htb-writeups/oopsie/"><img src="assets/writeups/oopsie.svg" width="48%" alt="Oopsie — Linux, Very Easy, Starting Point: IDOR · Cookie tampering · PHP reverse shell · SUID PATH hijacking (28/11/2026)"></a>
-  <a href="https://sprombash.github.io/htb-writeups/vaccine/"><img src="assets/writeups/vaccine.svg" width="48%" alt="Vaccine — Linux, Very Easy, Starting Point: FTP anónimo · ZIP/MD5 cracking · SQLi PostgreSQL · sudo vi (GTFOBins) (25/11/2026)"></a>
-  <br>
-  <a href="https://sprombash.github.io/htb-writeups/three/"><img src="assets/writeups/three.svg" width="48%" alt="Three — Linux, Very Easy, Starting Point: Vhosts · S3 bucket misconfig · PHP webshell (23/11/2026)"></a>
-  <a href="https://sprombash.github.io/htb-writeups/responder/"><img src="assets/writeups/responder.svg" width="48%" alt="Responder — Windows, Very Easy, Starting Point: LFI · captura NTLM · WinRM (18/11/2026)"></a>
-</p>
-<!-- WRITEUPS:END -->
-
-<p align="center"><sub>Se actualiza solo cada día desde <a href="https://github.com/SPROMbash/htb-writeups">htb-writeups</a>. Solo máquinas retiradas o de Starting Point, sin flags ni credenciales.</sub></p>
 
 ## 🗺️ Hoja de ruta de certificaciones
 
