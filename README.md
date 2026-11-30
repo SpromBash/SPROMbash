@@ -10,12 +10,12 @@
 </p>
 
 ```console
-tecen@kali:~$ whoami
-tecen
-tecen@kali:~$ cat about.txt
-Soy       : Tecén Díaz Quintana, Junior Pentester
+SpromBash@kali:~$ whoami
+sprombash
+SpromBash@kali:~$ cat about.txt
+Soy       : Tecén Díaz, Junior Pentester
 Formación : CFGS DAM + Curso de Especialización en Ciberseguridad
-Busco     : contrato formativo o prácticas de pentesting en Canarias
+Busco     : Contrato formativo de pentesting en Canarias
 Dónde     : Santa Cruz de Tenerife, Canarias
 Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 ```
