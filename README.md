@@ -9,6 +9,16 @@
   </picture>
 </p>
 
+```console
+SpromBash@kali:~$ whoami
+sprombash
+SpromBash@kali:~$ cat about.txt
+Soy       : Tecén Díaz, Junior Pentester
+Formación : CFGS DAM + Curso de Especialización en Ciberseguridad
+Busco     : Contrato formativo de pentesting en Canarias
+Dónde     : Santa Cruz de Tenerife, Canarias
+Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
+```
 ## 📂 Proyectos
 
 <table>
@@ -41,16 +51,6 @@
   </tr>
 </table>
 
-```console
-SpromBash@kali:~$ whoami
-sprombash
-SpromBash@kali:~$ cat about.txt
-Soy       : Tecén Díaz, Junior Pentester
-Formación : CFGS DAM + Curso de Especialización en Ciberseguridad
-Busco     : Contrato formativo de pentesting en Canarias
-Dónde     : Santa Cruz de Tenerife, Canarias
-Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
-```
 
 ## 🎯 Ahora mismo
 
