@@ -76,7 +76,7 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 ## 📂 Proyectos
 
 - **[htb-writeups](https://sprombash.github.io/htb-writeups/):** mi web de writeups de Hack The Box con MkDocs Material, GitHub Actions y GitHub Pages.
-- **[Cenco-Website](https://sprombash.github.io/Cenco-Website/):** web real para Cenco, empresa de artículos publicitarios de Tenerife, publicada con su permiso. HTML/CSS/JS sin dependencias, accesible y responsive; las imágenes pasan de ~4 MB a ~260 KB.
+- **[Cenco-Website](https://sprombash.github.io/Cenco-Website/):** propuesta de rediseño de la web de Cenco, empresa de artículos publicitarios de Tenerife (no llegó a desplegarse). HTML/CSS/JS sin dependencias, accesible y responsive; las imágenes pasan de ~4 MB a ~260 KB.
 - **[Inventario-DAD](https://github.com/SPROMbash/Inventario-DAD):** gestor de inventario escolar por aula en JavaFX + Hibernate/MySQL, con productos EAN-13 y RFID, categorías y registro de entradas y salidas.
 
 ## 🗺️ Hoja de ruta de certificaciones
