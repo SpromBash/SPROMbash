@@ -32,7 +32,7 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
       <img src="https://img.shields.io/badge/GitHub_Pages-1B2A49?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
     </td>
     <td width="33%" valign="top">
-      <a href="https://sprombash.github.io/Cenco-Website/"><img src="assets/cenco-website.webp" alt="Portada de la propuesta de rediseño de Cenco" width="100%"></a>
+      <a href="https://sprombash.github.io/Cenco-Website/"><img src="assets/cenco-website-borde.webp" alt="Portada de la propuesta de rediseño de Cenco" width="100%"></a>
       <h3><a href="https://github.com/SPROMbash/Cenco-Website">Cenco-Website</a></h3>
       Propuesta de rediseño para Cenco, empresa de artículos publicitarios de Tenerife (no llegó a desplegarse). Sin dependencias, accesible, y de ~4 MB a ~260 KB en imágenes.<br><br>
       <img src="https://img.shields.io/badge/HTML-1B2A49?style=flat-square&logo=html5&logoColor=white" alt="HTML">
