@@ -24,7 +24,7 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://sprombash.github.io/htb-writeups/"><img src="assets/htb-writeups.webp" alt="Portada de la web htb-writeups" width="100%"></a>
+      <a href="https://sprombash.github.io/htb-writeups/"><img src="assets/htb-writeups1.webp" alt="Portada de la web htb-writeups" width="100%"></a>
       <h3><a href="https://github.com/SPROMbash/htb-writeups">htb-writeups</a></h3>
       Mi web de writeups de Hack The Box. Se construye y publica sola con cada push.<br><br>
       <img src="https://img.shields.io/badge/MkDocs_Material-1B2A49?style=flat-square&logo=materialformkdocs&logoColor=white" alt="MkDocs Material">
