@@ -40,7 +40,7 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
       <img src="https://img.shields.io/badge/JavaScript-1B2A49?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/SPROMbash/Inventario-DAD"><img src="assets/inventario-dad.svg" alt="Arquitectura de Inventario-DAD: JavaFX, controladores, DAO, Hibernate y MySQL" width="100%"></a>
+      <a href="https://github.com/SPROMbash/Inventario-DAD"><img src="assets/inventario-dad-borde.svg" alt="Arquitectura de Inventario-DAD: JavaFX, controladores, DAO, Hibernate y MySQL" width="100%"></a>
       <h3><a href="https://github.com/SPROMbash/Inventario-DAD">Inventario-DAD</a></h3>
       Inventario escolar por aula: productos con EAN-13 y RFID, categorías y registro de entradas y salidas.<br><br>
       <img src="https://img.shields.io/badge/Java-1B2A49?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
