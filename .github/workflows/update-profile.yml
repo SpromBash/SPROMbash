@@ -10,8 +10,9 @@ on:
       - data/roadmap.yml
       - .github/scripts/update-profile.sh
 
+# Mínimo por defecto; solo el job que commitea el README puede escribir.
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: update-profile
@@ -21,6 +22,8 @@ jobs:
   update:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
+    permissions:
+      contents: write   # commit + push del README regenerado
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
