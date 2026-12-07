@@ -25,23 +25,23 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
   <tr>
     <td width="33%" valign="top">
       <a href="https://sprombash.github.io/htb-writeups/"><img src="assets/htb-writeups-800x450.webp" alt="Portada de la web htb-writeups" width="100%"></a>
-      <h3><a href="https://github.com/SPROMbash/htb-writeups">htb-writeups</a></h3>
+      <h3><a href="https://github.com/SpromBash/htb-writeups">htb-writeups</a></h3>
       Mi web de writeups de Hack The Box. Se construye y publica sola con cada push.<br><br>
-      <img src="https://img.shields.io/badge/MkDocs_Material-1B2A49?style=flat-square&logo=materialformkdocs&logoColor=white" alt="MkDocs Material">
+      <img src="https://img.shields.io/badge/Astro-1B2A49?style=flat-square&logo=astro&logoColor=white" alt="Astro">
       <img src="https://img.shields.io/badge/GitHub_Actions-1B2A49?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
       <img src="https://img.shields.io/badge/GitHub_Pages-1B2A49?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
     </td>
     <td width="33%" valign="top">
       <a href="https://sprombash.github.io/Cenco-Website/"><img src="assets/cenco-website-borde.webp" alt="Portada de la propuesta de rediseño de Cenco" width="100%"></a>
-      <h3><a href="https://github.com/SPROMbash/Cenco-Website">Cenco-Website</a></h3>
+      <h3><a href="https://github.com/SpromBash/Cenco-Website">Cenco-Website</a></h3>
       Propuesta de rediseño para Cenco, empresa de artículos publicitarios de Tenerife (no llegó a desplegarse). Sin dependencias, accesible, y de ~4 MB a ~260 KB en imágenes.<br><br>
       <img src="https://img.shields.io/badge/HTML-1B2A49?style=flat-square&logo=html5&logoColor=white" alt="HTML">
       <img src="https://img.shields.io/badge/CSS-1B2A49?style=flat-square&logo=css&logoColor=white" alt="CSS">
       <img src="https://img.shields.io/badge/JavaScript-1B2A49?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/SPROMbash/Inventario-DAD"><img src="assets/inventario-dad-borde.svg" alt="Arquitectura de Inventario-DAD: JavaFX, controladores, DAO, Hibernate y MySQL" width="100%"></a>
-      <h3><a href="https://github.com/SPROMbash/Inventario-DAD">Inventario-DAD</a></h3>
+      <a href="https://github.com/SpromBash/Inventario-DAD"><img src="assets/inventario-dad-borde.svg" alt="Arquitectura de Inventario-DAD: JavaFX, controladores, DAO, Hibernate y MySQL" width="100%"></a>
+      <h3><a href="https://github.com/SpromBash/Inventario-DAD">Inventario-DAD</a></h3>
       Inventario escolar por aula: productos con EAN-13 y RFID, categorías y registro de entradas y salidas.<br><br>
       <img src="https://img.shields.io/badge/Java-1B2A49?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
       <img src="https://img.shields.io/badge/JavaFX-1B2A49?style=flat-square" alt="JavaFX">
@@ -50,6 +50,19 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
     </td>
   </tr>
 </table>
+
+### 🛠️ Herramientas propias y webs
+
+| Proyecto | Qué hace |
+|---|---|
+| [sprombash.github.io](https://sprombash.github.io) | Mi portfolio: seguridad ofensiva, herramientas propias y desarrollo web. |
+| [Web de writeups](https://sprombash.github.io/htb-writeups/) | Writeups de Hack The Box paso a paso, con buscador. Solo máquinas retiradas o de Starting Point. |
+| [htb-scaffolder](https://github.com/SpromBash/htb-scaffolder) | Prepara una máquina de HTB en un comando: carpeta, nmap en dos fases y README listo para rellenar. |
+| [web-enum](https://github.com/SpromBash/web-enum) | Enumeración web de objetivos autorizados: tecnologías, contenido con wordlists y cabeceras de seguridad. |
+| [osint-recon](https://github.com/SpromBash/osint-recon) | Reúne en paralelo información pública de un dominio u organización desde varias fuentes OSINT. |
+| [config-audit](https://github.com/SpromBash/config-audit) | Auditoría de configuración, solo lectura: cabeceras HTTP, TLS y permisos de Linux, con severidad y arreglo. |
+| [pentest-report](https://github.com/SpromBash/pentest-report) | Organiza hallazgos, evidencias y comandos de un pentest o CTF y los convierte en un informe profesional. |
+| [router-audit](https://github.com/SpromBash/router-audit) | Skill de Claude Code que audita y optimiza el wifi del router de casa sin cambiar nada sin tu OK. |
 
 
 ## 🎯 Ahora mismo
@@ -74,7 +87,7 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 </p>
 <!-- WRITEUPS:END -->
 
-<p align="center"><sub>Se actualiza solo cada día desde <a href="https://github.com/SPROMbash/htb-writeups">htb-writeups</a>. Solo máquinas retiradas o de Starting Point, sin flags ni credenciales.</sub></p>
+<p align="center"><sub>Se actualiza solo cada día desde <a href="https://github.com/SpromBash/htb-writeups">htb-writeups</a>. Solo máquinas retiradas o de Starting Point, sin flags ni credenciales.</sub></p>
 
 ## 🧰 Herramientas
 
@@ -125,9 +138,9 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 
 <div align="center">
   <p>Busco contrato formativo o prácticas de pentesting en Canarias. Hablamos.</p>
-  <a href="https://sprombash.github.io/htb-writeups/"><img src="https://img.shields.io/badge/Web_de_writeups-1B2A49?style=for-the-badge&logo=materialformkdocs&logoColor=white" alt="Web de writeups"></a>
+  <a href="https://sprombash.github.io/htb-writeups/"><img src="https://img.shields.io/badge/Web_de_writeups-1B2A49?style=for-the-badge&logo=astro&logoColor=white" alt="Web de writeups"></a>
   <a href="https://www.linkedin.com/in/tecen-diaz/"><img src="https://img.shields.io/badge/LinkedIn-1B2A49?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI0LjYiIHI9IjIuNCIvPjxyZWN0IHg9IjIuOSIgeT0iOC40IiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjEyLjYiLz48cGF0aCBkPSJNOS42IDguNGg0djEuOGMuNi0xLjEgMi0yLjEgNC4xLTIuMSA0LjIgMCA0LjkgMi43IDQuOSA2LjNWMjFoLTQuMnYtNS45YzAtMS40IDAtMy4zLTItMy4zcy0yLjQgMS42LTIuNCAzLjJWMjFIOS42eiIvPjwvZz48L3N2Zz4%3D" alt="LinkedIn"></a>
-  <a href="https://github.com/SPROMbash"><img src="https://img.shields.io/badge/GitHub-1B2A49?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/SpromBash"><img src="https://img.shields.io/badge/GitHub-1B2A49?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1B2A49&height=100&section=footer" alt="" width="100%">
