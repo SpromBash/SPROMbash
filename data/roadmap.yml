@@ -7,18 +7,14 @@
 # Cuando apruebe una, basta con cambiar su estado a "obtenida".
 
 - nombre: eJPT
-  anio: 2026
+  anio: 2027
   estado: en_curso
 
 - nombre: CPTS
   anio: 2027
   estado: objetivo
 
-- nombre: CWES
-  anio: 2028
-  estado: objetivo
-
-- nombre: CDSA
+- nombre: OSCP
   anio: 2028
   estado: objetivo
 
