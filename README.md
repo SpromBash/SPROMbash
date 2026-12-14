@@ -79,7 +79,7 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 
 <!-- WRITEUPS:START -->
 <p align="center">
-  <a href="https://sprombash.github.io/htb-writeups/unified/"><img src="assets/writeups/unified.svg" width="48%" alt="Unified — Linux, Very Easy, Starting Point: Log4Shell (CVE-2021-44228) · Rogue JNDI/LDAP · MongoDB without auth · Admin hash replacement · Credentials in app panel (13/12/2026)"></a>
+  <a href="https://sprombash.github.io/htb-writeups/unified/"><img src="assets/writeups/unified.svg" width="48%" alt="Unified — Linux, Very Easy, Starting Point: Log4Shell (CVE-2021-44228) · Rogue JNDI/LDAP · MongoDB without auth · Admin hash replacement · Credentials in app panel (14/12/2026)"></a>
   <a href="https://sprombash.github.io/htb-writeups/archetype/"><img src="assets/writeups/archetype.svg" width="48%" alt="Archetype — Windows, Very Easy, Starting Point: SMB guest · Credentials in .dtsConfig · MSSQL xp_cmdshell · PowerShell history · psexec (13/12/2026)"></a>
   <br>
   <a href="https://sprombash.github.io/htb-writeups/oopsie/"><img src="assets/writeups/oopsie.svg" width="48%" alt="Oopsie — Linux, Very Easy, Starting Point: IDOR · Cookie tampering · PHP reverse shell · SUID PATH hijacking (28/11/2026)"></a>
