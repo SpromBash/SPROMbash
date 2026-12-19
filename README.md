@@ -73,7 +73,7 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 <p align="center">
   <img src="assets/now/ejpt.svg" width="32%" alt="eJPT: en curso, examen previsto a inicios de 2027">
   <img src="assets/now/hack4u.svg" width="32%" alt="Hack4u: curso de Introducción al Hacking, en curso">
-  <img src="assets/now/htb.svg" width="32%" alt="Hack The Box: practicando, 6 máquinas documentadas en Starting Point">
+  <img src="assets/now/htb.svg" width="32%" alt="Hack The Box: practicando, 7 máquinas documentadas en Starting Point">
 </p>
 <!-- NOW:END -->
 
@@ -81,14 +81,14 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 
 <!-- WRITEUPS:START -->
 <p align="center">
+  <a href="https://sprombash.github.io/htb-writeups/cap/"><img src="assets/writeups/cap.svg" width="48%" alt="Cap — Linux, Easy, Retired: IDOR · Clear-text FTP in pcap · Password reuse (FTP → SSH) · cap_setuid on Python (GTFOBins) (18/12/2026)"></a>
   <a href="https://sprombash.github.io/htb-writeups/unified/"><img src="assets/writeups/unified.svg" width="48%" alt="Unified — Linux, Very Easy, Starting Point: Log4Shell (CVE-2021-44228) · Rogue JNDI/LDAP · MongoDB without auth · Admin hash replacement · Credentials in app panel (14/12/2026)"></a>
+  <br>
   <a href="https://sprombash.github.io/htb-writeups/archetype/"><img src="assets/writeups/archetype.svg" width="48%" alt="Archetype — Windows, Very Easy, Starting Point: SMB guest · Credentials in .dtsConfig · MSSQL xp_cmdshell · PowerShell history · psexec (13/12/2026)"></a>
-  <br>
   <a href="https://sprombash.github.io/htb-writeups/oopsie/"><img src="assets/writeups/oopsie.svg" width="48%" alt="Oopsie — Linux, Very Easy, Starting Point: IDOR · Cookie tampering · PHP reverse shell · SUID PATH hijacking (28/11/2026)"></a>
-  <a href="https://sprombash.github.io/htb-writeups/vaccine/"><img src="assets/writeups/vaccine.svg" width="48%" alt="Vaccine — Linux, Very Easy, Starting Point: FTP anónimo · ZIP/MD5 cracking · SQLi PostgreSQL · sudo vi (GTFOBins) (25/11/2026)"></a>
   <br>
+  <a href="https://sprombash.github.io/htb-writeups/vaccine/"><img src="assets/writeups/vaccine.svg" width="48%" alt="Vaccine — Linux, Very Easy, Starting Point: FTP anónimo · ZIP/MD5 cracking · SQLi PostgreSQL · sudo vi (GTFOBins) (25/11/2026)"></a>
   <a href="https://sprombash.github.io/htb-writeups/three/"><img src="assets/writeups/three.svg" width="48%" alt="Three — Linux, Very Easy, Starting Point: Vhosts · S3 bucket misconfig · PHP webshell (23/11/2026)"></a>
-  <a href="https://sprombash.github.io/htb-writeups/responder/"><img src="assets/writeups/responder.svg" width="48%" alt="Responder — Windows, Very Easy, Starting Point: LFI · captura NTLM · WinRM (18/11/2026)"></a>
 </p>
 <!-- WRITEUPS:END -->
 
